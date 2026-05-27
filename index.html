@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engines – A Play</title>
+  <script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Rockwell+Nova:wght@400;700&family=Rockwell+Nova+Condensed:wght@700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --steel: #1a1a1a;
+      --text-dark: #111110;
+      --accent: #2a2a28;
+      --paper: #d8d8d4;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--steel);
+      background-image:
+        repeating-linear-gradient(
+          0deg,
+          transparent,
+          transparent 2px,
+          rgba(255,255,255,0.03) 2px,
+          rgba(255,255,255,0.03) 4px
+        );
+      font-family: 'Libre Baskerville', Georgia, serif;
+      color: var(--text-dark);
+      padding: 60px 20px 100px;
+    }
+
+    .page {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 70px 80px 90px;
+      box-shadow: 0 12px 80px rgba(0,0,0,0.5), 0 2px 8px rgba(0,0,0,0.3);
+      position: relative;
+    }
+
+    .page::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 7px;
+      background: var(--steel);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+      padding-top: 20px;
+    }
+
+    h1 {
+      font-family: 'Rockwell Nova Condensed', 'Rockwell', serif;
+      font-weight: 700;
+      font-size: 5.4rem;
+      line-height: 0.92;
+      letter-spacing: -0.01em;
+      color: var(--text-dark);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-family: 'Rockwell Nova', 'Rockwell', serif;
+      font-size: 1rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .divider {
+      width: 80px;
+      height: 3px;
+      background: var(--steel);
+      margin: 22px auto;
+    }
+
+    .cast-label {
+      font-family: 'Rockwell Nova', 'Rockwell', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: #777770;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .cast {
+      font-family: 'Rockwell Nova', 'Rockwell', serif;
+      font-size: 1rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-align: center;
+      line-height: 2.2;
+      margin-bottom: 56px;
+    }
+
+    .play-body {
+      font-size: 1.12rem;
+      line-height: 1.9;
+    }
+
+    .stage-direction {
+      font-style: italic;
+      color: #555550;
+      margin: 1.4em 0;
+      font-size: 1.12rem;
+    }
+
+    .beat {
+      font-style: italic;
+      color: #555550;
+      font-size: 1.12rem;
+      margin: 0.9em 0;
+    }
+
+    .speech-group {
+      margin: 1.5em 0;
+    }
+
+    .speaker {
+      font-family: 'Rockwell Nova', 'Rockwell', serif;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      display: block;
+      margin-bottom: 0.3em;
+    }
+
+    .speech-line {
+      margin: 0;
+    }
+
+    .signature {
+      margin-top: 64px;
+      text-align: center;
+      font-family: 'Rockwell Nova', 'Rockwell', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.32em;
+      text-transform: lowercase;
+      color: #aaa89f;
+    }
+
+    .signature a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .signature a:hover {
+      color: #888880;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 48px 28px 64px;
+      }
+      h1 {
+        font-size: 3.4rem;
+      }
+      .play-body,
+      .stage-direction,
+      .beat {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Engines</h1>
+      <div class="divider"></div>
+      <div class="subtitle">A Play</div>
+      <div class="divider"></div>
+      <div class="cast">
+        <span class="cast-label">Cast</span>
+        The Instructor &nbsp;/&nbsp; The German Industrialist &nbsp;/&nbsp; The New Student &nbsp;/&nbsp; The First Student &nbsp;/&nbsp; The Other Students
+      </div>
+    </header>
+
+    <div class="play-body">
+
+      <p class="stage-direction">(A classroom at the institute. The Instructor stands at the front, next to him a well-dressed gentleman in his late fifties.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The Instructor</span>
+        <p class="speech-line">Our guest today will talk about governance and capitalism. He will highlight, I believe, some of the common misunderstandings in the modern discourse about markets. He will speak from experience. He was himself a builder of great fortunes and a pioneer of what has become known as the Deep Value Theory of Labour.</p>
+      </div>
+
+      <p class="stage-direction">(The German Industrialist steps forward.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Thank you. I will speak plainly. Industry can do well under democracy. I will not deny it. We are still making good money. But let me tell you — it is a tiresome business. Lobbyists here, lobbyists there. Lobbyists in Berlin, lobbyists in Brussels, lobbyists in Washington. And so many bribes — it's really quite vulgar. Bribes not to the great figures, that one understands, but to the little MPs with their little constituencies, the committee secretaries, the union bosses, the inspectors, the administrators. And their wives and children.</p>
+      </div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Yes, it functions. But the tedium of it. It almost takes the fun out of it. And you may ask — when were the great fortunes made?</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The Other Students</span>
+        <p class="speech-line">When did you get rich?</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">I tell you when. Not under parliamentary committees. Not under oversight hearings. They were made in our glorious epoch. They were made when everything was aligned. Politics, industry, consumers all working hand in hand. Think about the roads — long straight roads, roads that said: we are going somewhere, and we are going there fast. But where there are roads you need the motorcars, promising unprecedented mobility for every citizen. A magnificent idea. And the motorcars need engines but so do the planes and the tanks. And they are not so different from one another. So you build them all. Under one roof. And then one innovation pushing the next. Everything feeding everything else. This is alignment.</p>
+      </div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">And essentially no bribes. Yes, a few, sure, and with more zeroes attached, but they are enjoyable.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The New Student</span>
+        <p class="speech-line">Is this what bundling means?</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Bundling of the best kind. A source of efficiency and joy.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The New Student</span>
+        <p class="speech-line">And what is this deep value theory about? Can you tell us?</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Ah, the grand question of labor. Let me start with a detour. You might ask why authoritarian regimes so often display certain, um, tendencies … Certain attitudes toward particular populations.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The Other Students <em style="font-family: 'Libre Baskerville', serif; font-weight:400; letter-spacing:0; text-transform:none;">(loud)</em></span>
+        <p class="speech-line">The —</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The Instructor</span>
+        <p class="speech-line">Silence! Not here!</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">I don't mind. They get the drift. So what do you think this is? You think it is ideology? Stupidity? Racial vanity? Then think again. It is quite simple. When things work really well, when everything is, yes, bundled, you have cheap labor.</p>
+      </div>
+
+      <p class="beat">(A beat.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Abundant labor. Labor that does not negotiate. That is the logic. The rest is decoration.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The First Student</span>
+        <p class="speech-line">Could you not have fed them better?</p>
+      </div>
+
+      <p class="beat">(A pause.)</p>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">That is a fair point. The mechanics were, in retrospect, a tad suboptimal. But food was scarce, and everything was a little, um, frantic. You understand.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The Other Students</span>
+        <p class="speech-line">We understand.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">Some of us paid compensations, later. Voluntarily. But compared to what was made? It was a trifle. And in many ways, it was, given where we were then, after the glorious epoch, the cherry on the cake. A real bargain. All good again with the, um, democrats and all forgotten. Beautiful.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The Instructor</span>
+        <p class="speech-line">I have published about the Deep Value Theory myself.</p>
+      </div>
+
+      <div class="speech-group">
+        <span class="speaker">The German Industrialist</span>
+        <p class="speech-line">I am glad to hear this. But let me close on a different note. I know this is not a business school. You are not here to become industrialists. I understand that. But you should know — we are waiting for you. We are ready. We have always been ready. We will be ready again.</p>
+      </div>
+
+      <p class="stage-direction">(The Instructor begins to applaud.)</p>
+
+    </div>
+
+    <div class="signature">
+      <a href="https://steffenhuck.github.io" target="_blank">steffen huck</a>
+    </div>
+
+  </div>
+</body>
+</html>
